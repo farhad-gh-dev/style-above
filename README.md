@@ -28,7 +28,7 @@ offline, exactly as committed.
 | Library          | Version | Used for                                  | Path                                   |
 | ---------------- | ------- | ----------------------------------------- | -------------------------------------- |
 | Bootstrap        | 4.3.1   | Grid, navbar, buttons, responsive layout  | `libs/bootstrap/css`, `libs/bootstrap/js` |
-| Font Awesome Free| 5.11.2  | Icons (solid, regular, brands) + webfonts | `libs/fontawesome/`                    |
+| Font Awesome Free | 5.11.2  | Icons (solid, regular, brands) + webfonts | `libs/fontawesome/`                    |
 | jQuery           | 3.4.1   | Required by Bootstrap 4's JS              | `libs/jquery/jquery-3.4.1.min.js`      |
 | axe-core         | —       | In-browser accessibility audit (dev aid)  | `libs/axe.min.js`                      |
 
